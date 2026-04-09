@@ -1,0 +1,11 @@
+{
+  "name": "maritime-tracking-system",
+  "version": "1.0.0",
+  "description": "Maritime Big Data Tracking Command Center",
+  "scripts": {
+    "dev": "uvicorn main:app --reload",
+    "start": "uvicorn main:app",
+    "simulate": "python data_generator.py"
+  },
+  "author": "Antigravity Pipeline"
+}
